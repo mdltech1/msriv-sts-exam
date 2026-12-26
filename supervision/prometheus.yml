@@ -1,0 +1,15 @@
+# Prometheus sur srv-stockage : collecte locale toutes les 15 secondes.
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: prometheus
+    static_configs:
+      - targets: ["127.0.0.1:9090"]
+
+  # node_exporter : système (CPU, mémoire, disques, réseau, ZFS)
+  # et métriques du projet écrites dans /var/lib/prometheus/node-exporter/*.prom
+  - job_name: srv-stockage
+    static_configs:
+      - targets: ["127.0.0.1:9100"]

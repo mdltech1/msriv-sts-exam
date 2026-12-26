@@ -1,0 +1,4 @@
+# Ne jamais publier d'identifiants
+.smb_*
+*.key
+id_*

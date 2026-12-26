@@ -1,0 +1,4 @@
+# crontab de maam : snapshots et réplication
+*/15 * * * * /usr/local/bin/snap-replic.sh
+# crontab de root : surveillance par l'IA
+* * * * * /usr/bin/python3 /opt/ia/detection.py surveiller >> /opt/ia/surveillance.log 2>&1

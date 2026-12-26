@@ -1,0 +1,2 @@
+Ce dossier reçoit les journaux réels des tests (voir README, section « Journaux de test »).
+Aucune donnée de patient réelle : les dossiers et l'activité sont simulés.
