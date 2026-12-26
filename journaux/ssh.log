@@ -1,0 +1,260 @@
+2026-12-23T11:36:52.058373+00:00 srv-stockage sshd-session[5175]: Accepted password for maam from 10.0.2.2 port 64184 ssh2
+2026-12-23T11:36:52.063413+00:00 srv-stockage sshd-session[5175]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-23T12:44:40.733762+00:00 srv-stockage sshd-session[8116]: Failed password for maam from 10.0.2.2 port 57195 ssh2
+2026-12-23T12:44:40.923814+00:00 srv-stockage sshd-session[8116]: Failed password for maam from 10.0.2.2 port 57195 ssh2
+2026-12-23T12:44:40.932958+00:00 srv-stockage sshd-session[8116]: Connection reset by authenticating user maam 10.0.2.2 port 57195 [preauth]
+2026-12-23T12:45:17.640437+00:00 srv-stockage sshd-session[8212]: Accepted password for maam from 10.0.2.2 port 57197 ssh2
+2026-12-23T12:45:17.651402+00:00 srv-stockage sshd-session[8212]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-23T12:45:18.888545+00:00 srv-stockage sshd-session[8312]: Received disconnect from 10.0.2.2 port 57197:11: disconnected by user
+2026-12-23T12:45:18.889101+00:00 srv-stockage sshd-session[8312]: Disconnected from user maam 10.0.2.2 port 57197
+2026-12-23T12:45:18.891811+00:00 srv-stockage sshd-session[8212]: pam_unix(sshd:session): session closed for user maam
+2026-12-23T12:55:21.554065+00:00 srv-stockage sshd-session[10801]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-23T12:55:23.883246+00:00 srv-stockage sshd-session[10801]: Failed password for maam from 127.0.0.1 port 33530 ssh2
+2026-12-23T12:55:24.752240+00:00 srv-stockage sshd-session[10801]: Connection closed by authenticating user maam 127.0.0.1 port 33530 [preauth]
+2026-12-23T13:15:13.928568+00:00 srv-stockage sshd-session[11694]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-23T13:15:15.447792+00:00 srv-stockage sshd-session[11694]: Failed password for maam from 127.0.0.1 port 33492 ssh2
+2026-12-23T13:15:15.517860+00:00 srv-stockage sshd-session[11694]: Connection closed by authenticating user maam 127.0.0.1 port 33492 [preauth]
+2026-12-23T13:45:43.542516+00:00 srv-stockage sshd-session[12657]: Accepted password for maam from 10.0.2.2 port 53016 ssh2
+2026-12-23T13:45:43.547088+00:00 srv-stockage sshd-session[12657]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-23T13:48:05.872153+00:00 srv-stockage sshd-session[12952]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-23T13:48:07.865088+00:00 srv-stockage sshd-session[12952]: Failed password for maam from 127.0.0.1 port 35514 ssh2
+2026-12-23T13:48:09.068974+00:00 srv-stockage sshd-session[12952]: Connection closed by authenticating user maam 127.0.0.1 port 35514 [preauth]
+2026-12-23T13:50:57.691202+00:00 srv-stockage sshd-session[13098]: Invalid user admin1 from 127.0.0.1 port 53320
+2026-12-23T13:50:57.697767+00:00 srv-stockage sshd-session[13100]: Invalid user admin1 from 127.0.0.1 port 53326
+2026-12-23T13:50:57.700494+00:00 srv-stockage sshd-session[13097]: Invalid user admin4 from 127.0.0.1 port 53312
+2026-12-23T13:50:57.704999+00:00 srv-stockage sshd-session[13098]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-23T13:50:57.705488+00:00 srv-stockage sshd-session[13098]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-23T13:50:57.708751+00:00 srv-stockage sshd-session[13100]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-23T13:50:57.709245+00:00 srv-stockage sshd-session[13100]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-23T13:50:57.710732+00:00 srv-stockage sshd-session[13097]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-23T13:50:57.711024+00:00 srv-stockage sshd-session[13097]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-23T13:50:57.724549+00:00 srv-stockage sshd-session[13103]: Invalid user admin0 from 127.0.0.1 port 53350
+2026-12-23T13:50:57.729968+00:00 srv-stockage sshd-session[13103]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-23T13:50:57.730089+00:00 srv-stockage sshd-session[13103]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-23T13:50:57.740480+00:00 srv-stockage sshd-session[13099]: Invalid user admin3 from 127.0.0.1 port 53322
+2026-12-23T13:50:57.745017+00:00 srv-stockage sshd-session[13099]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-23T13:50:57.745477+00:00 srv-stockage sshd-session[13099]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-23T13:50:57.755808+00:00 srv-stockage sshd-session[13101]: Invalid user admin2 from 127.0.0.1 port 53334
+2026-12-23T13:50:57.761039+00:00 srv-stockage sshd-session[13101]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-23T13:50:57.761071+00:00 srv-stockage sshd-session[13101]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-23T13:50:59.368143+00:00 srv-stockage sshd-session[13098]: Failed password for invalid user admin1 from 127.0.0.1 port 53320 ssh2
+2026-12-23T13:50:59.387131+00:00 srv-stockage sshd-session[13098]: Connection closed by invalid user admin1 127.0.0.1 port 53320 [preauth]
+2026-12-23T13:50:59.661748+00:00 srv-stockage sshd-session[13101]: Failed password for invalid user admin2 from 127.0.0.1 port 53334 ssh2
+2026-12-23T13:50:59.712476+00:00 srv-stockage sshd-session[13099]: Failed password for invalid user admin3 from 127.0.0.1 port 53322 ssh2
+2026-12-23T13:50:59.751966+00:00 srv-stockage sshd-session[13099]: Connection closed by invalid user admin3 127.0.0.1 port 53322 [preauth]
+2026-12-23T13:50:59.870326+00:00 srv-stockage sshd-session[13103]: Failed password for invalid user admin0 from 127.0.0.1 port 53350 ssh2
+2026-12-23T13:51:00.136189+00:00 srv-stockage sshd-session[13097]: Failed password for invalid user admin4 from 127.0.0.1 port 53312 ssh2
+2026-12-23T13:51:00.373879+00:00 srv-stockage sshd-session[13100]: Failed password for invalid user admin1 from 127.0.0.1 port 53326 ssh2
+2026-12-23T13:51:01.084551+00:00 srv-stockage sshd-session[13100]: Connection closed by invalid user admin1 127.0.0.1 port 53326 [preauth]
+2026-12-23T13:51:01.135785+00:00 srv-stockage sshd-session[13101]: Connection closed by invalid user admin2 127.0.0.1 port 53334 [preauth]
+2026-12-23T13:51:01.533210+00:00 srv-stockage sshd-session[13097]: Connection closed by invalid user admin4 127.0.0.1 port 53312 [preauth]
+2026-12-23T13:51:01.839495+00:00 srv-stockage sshd-session[13103]: Connection closed by invalid user admin0 127.0.0.1 port 53350 [preauth]
+2026-12-23T14:01:31.911217+00:00 srv-stockage sshd-session[13855]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-23T14:01:33.879152+00:00 srv-stockage sshd-session[13855]: Failed password for maam from 127.0.0.1 port 49374 ssh2
+2026-12-23T14:01:35.079905+00:00 srv-stockage sshd-session[13855]: Connection closed by authenticating user maam 127.0.0.1 port 49374 [preauth]
+2026-12-23T14:04:07.237702+00:00 srv-stockage sshd-session[13991]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-23T14:04:08.907160+00:00 srv-stockage sshd-session[13991]: Failed password for maam from 127.0.0.1 port 60352 ssh2
+2026-12-23T14:04:10.395048+00:00 srv-stockage sshd-session[13991]: Connection closed by authenticating user maam 127.0.0.1 port 60352 [preauth]
+2026-12-23T14:09:33.281430+00:00 srv-stockage sshd-session[14153]: Invalid user admin1 from 127.0.0.1 port 46826
+2026-12-23T14:09:33.319302+00:00 srv-stockage sshd-session[14153]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-23T14:09:33.320594+00:00 srv-stockage sshd-session[14153]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-23T14:09:34.906119+00:00 srv-stockage sshd-session[14153]: Failed password for invalid user admin1 from 127.0.0.1 port 46826 ssh2
+2026-12-23T14:09:34.996487+00:00 srv-stockage sshd-session[14153]: Connection closed by invalid user admin1 127.0.0.1 port 46826 [preauth]
+2026-12-23T14:23:06.856920+00:00 srv-stockage sshd-session[14436]: Accepted password for maam from 10.0.2.2 port 63800 ssh2
+2026-12-23T14:23:06.865707+00:00 srv-stockage sshd-session[14436]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-23T14:23:09.926377+00:00 srv-stockage sshd-session[14500]: Read error from remote host 10.0.2.2 port 63800: Connection reset by peer
+2026-12-23T14:23:09.938645+00:00 srv-stockage sshd-session[14436]: pam_unix(sshd:session): session closed for user maam
+2026-12-23T14:31:45.934060+00:00 srv-stockage sshd-session[14730]: Accepted password for maam from 10.0.2.2 port 51882 ssh2
+2026-12-23T14:31:45.948839+00:00 srv-stockage sshd-session[14730]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-23T14:31:49.224766+00:00 srv-stockage sshd-session[14787]: Read error from remote host 10.0.2.2 port 51882: Connection reset by peer
+2026-12-23T14:31:49.230921+00:00 srv-stockage sshd-session[14730]: pam_unix(sshd:session): session closed for user maam
+2026-12-23T14:55:17.418947+00:00 srv-stockage sshd-session[15273]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.0.2.2  user=maam
+2026-12-23T14:55:19.004828+00:00 srv-stockage sshd-session[15273]: Failed password for maam from 10.0.2.2 port 63813 ssh2
+2026-12-23T14:55:20.592842+00:00 srv-stockage sshd-session[15273]: fatal: userauth_finish: send failure packet: Connection reset by peer [preauth]
+2026-12-23T15:00:01.029070+00:00 srv-stockage sshd-session[15404]: Connection reset by authenticating user maam 10.0.2.2 port 60248 [preauth]
+2026-12-23T15:00:12.106905+00:00 srv-stockage sshd-session[15475]: Accepted password for maam from 10.0.2.2 port 60249 ssh2
+2026-12-23T15:00:12.130750+00:00 srv-stockage sshd-session[15475]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-23T15:00:15.675988+00:00 srv-stockage sshd-session[15611]: Received disconnect from 10.0.2.2 port 60249:11: disconnected by user
+2026-12-23T15:00:15.676146+00:00 srv-stockage sshd-session[15611]: Disconnected from user maam 10.0.2.2 port 60249
+2026-12-23T15:00:15.677907+00:00 srv-stockage sshd-session[15475]: pam_unix(sshd:session): session closed for user maam
+2026-12-23T15:01:21.219749+00:00 srv-stockage sshd-session[15625]: Accepted password for maam from 10.0.2.2 port 53052 ssh2
+2026-12-23T15:01:21.231980+00:00 srv-stockage sshd-session[15625]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-23T15:01:24.453496+00:00 srv-stockage sshd-session[15682]: Received disconnect from 10.0.2.2 port 53052:11: disconnected by user
+2026-12-23T15:01:24.454507+00:00 srv-stockage sshd-session[15682]: Disconnected from user maam 10.0.2.2 port 53052
+2026-12-23T15:01:24.458769+00:00 srv-stockage sshd-session[15625]: pam_unix(sshd:session): session closed for user maam
+-- Boot 90b94422fe014e70b9c74e45623ebc50 --
+2026-12-25T13:24:32.158050+00:00 srv-stockage sshd-session[1817]: Accepted password for maam from 10.0.2.2 port 63460 ssh2
+2026-12-25T13:24:32.162457+00:00 srv-stockage sshd-session[1817]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-25T13:32:52.560708+00:00 srv-stockage sshd-session[2256]: Accepted password for maam from 10.0.2.2 port 56751 ssh2
+2026-12-25T13:32:52.564752+00:00 srv-stockage sshd-session[2256]: pam_unix(sshd:session): session opened for user maam(uid=1000) by maam(uid=0)
+2026-12-25T13:34:41.470514+00:00 srv-stockage sshd-session[2466]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-25T13:34:44.031781+00:00 srv-stockage sshd-session[2466]: Failed password for maam from 127.0.0.1 port 41186 ssh2
+2026-12-25T13:34:44.672188+00:00 srv-stockage sshd-session[2466]: Connection closed by authenticating user maam 127.0.0.1 port 41186 [preauth]
+2026-12-25T13:35:23.381737+00:00 srv-stockage sshd-session[2528]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-25T13:35:24.768332+00:00 srv-stockage sshd-session[2528]: Failed password for maam from 127.0.0.1 port 40930 ssh2
+2026-12-25T13:35:25.005214+00:00 srv-stockage sshd-session[2528]: Connection closed by authenticating user maam 127.0.0.1 port 40930 [preauth]
+2026-12-25T13:36:21.556251+00:00 srv-stockage sshd-session[2625]: Invalid user admin0 from 127.0.0.1 port 52720
+2026-12-25T13:36:21.560981+00:00 srv-stockage sshd-session[2625]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:36:21.561001+00:00 srv-stockage sshd-session[2625]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:36:21.579570+00:00 srv-stockage sshd-session[2626]: Invalid user admin4 from 127.0.0.1 port 52724
+2026-12-25T13:36:21.588726+00:00 srv-stockage sshd-session[2631]: Invalid user admin1 from 127.0.0.1 port 52772
+2026-12-25T13:36:21.597969+00:00 srv-stockage sshd-session[2631]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:36:21.598081+00:00 srv-stockage sshd-session[2631]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:36:21.600195+00:00 srv-stockage sshd-session[2628]: Invalid user admin3 from 127.0.0.1 port 52748
+2026-12-25T13:36:21.602077+00:00 srv-stockage sshd-session[2627]: Invalid user admin1 from 127.0.0.1 port 52732
+2026-12-25T13:36:21.604210+00:00 srv-stockage sshd-session[2630]: Invalid user admin2 from 127.0.0.1 port 52760
+2026-12-25T13:36:21.608714+00:00 srv-stockage sshd-session[2627]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:36:21.608847+00:00 srv-stockage sshd-session[2627]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:36:21.612439+00:00 srv-stockage sshd-session[2626]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:36:21.612607+00:00 srv-stockage sshd-session[2626]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:36:21.614156+00:00 srv-stockage sshd-session[2628]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:36:21.614771+00:00 srv-stockage sshd-session[2630]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:36:21.614947+00:00 srv-stockage sshd-session[2628]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:36:21.615101+00:00 srv-stockage sshd-session[2630]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:36:23.111383+00:00 srv-stockage sshd-session[2627]: Failed password for invalid user admin1 from 127.0.0.1 port 52732 ssh2
+2026-12-25T13:36:23.295897+00:00 srv-stockage sshd-session[2627]: Connection closed by invalid user admin1 127.0.0.1 port 52732 [preauth]
+2026-12-25T13:36:23.482079+00:00 srv-stockage sshd-session[2626]: Failed password for invalid user admin4 from 127.0.0.1 port 52724 ssh2
+2026-12-25T13:36:23.485578+00:00 srv-stockage sshd-session[2628]: Failed password for invalid user admin3 from 127.0.0.1 port 52748 ssh2
+2026-12-25T13:36:23.500916+00:00 srv-stockage sshd-session[2626]: Connection closed by invalid user admin4 127.0.0.1 port 52724 [preauth]
+2026-12-25T13:36:23.612504+00:00 srv-stockage sshd-session[2628]: Connection closed by invalid user admin3 127.0.0.1 port 52748 [preauth]
+2026-12-25T13:36:23.638527+00:00 srv-stockage sshd-session[2630]: Failed password for invalid user admin2 from 127.0.0.1 port 52760 ssh2
+2026-12-25T13:36:23.797926+00:00 srv-stockage sshd-session[2625]: Failed password for invalid user admin0 from 127.0.0.1 port 52720 ssh2
+2026-12-25T13:36:23.961634+00:00 srv-stockage sshd-session[2631]: Failed password for invalid user admin1 from 127.0.0.1 port 52772 ssh2
+2026-12-25T13:36:24.970985+00:00 srv-stockage sshd-session[2630]: Connection closed by invalid user admin2 127.0.0.1 port 52760 [preauth]
+2026-12-25T13:36:24.974381+00:00 srv-stockage sshd-session[2631]: Connection closed by invalid user admin1 127.0.0.1 port 52772 [preauth]
+2026-12-25T13:36:25.675713+00:00 srv-stockage sshd-session[2625]: Connection closed by invalid user admin0 127.0.0.1 port 52720 [preauth]
+2026-12-25T13:38:13.537809+00:00 srv-stockage sshd-session[2846]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-25T13:38:15.999527+00:00 srv-stockage sshd-session[2846]: Failed password for maam from 127.0.0.1 port 36068 ssh2
+2026-12-25T13:38:16.734910+00:00 srv-stockage sshd-session[2846]: Connection closed by authenticating user maam 127.0.0.1 port 36068 [preauth]
+2026-12-25T13:42:19.110059+00:00 srv-stockage sshd-session[3441]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-25T13:42:21.781538+00:00 srv-stockage sshd-session[3441]: Failed password for maam from 127.0.0.1 port 44006 ssh2
+2026-12-25T13:42:22.311374+00:00 srv-stockage sshd-session[3441]: Connection closed by authenticating user maam 127.0.0.1 port 44006 [preauth]
+2026-12-25T13:42:29.560841+00:00 srv-stockage sshd-session[3464]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-25T13:42:31.485787+00:00 srv-stockage sshd-session[3464]: Failed password for maam from 127.0.0.1 port 35084 ssh2
+2026-12-25T13:42:32.760117+00:00 srv-stockage sshd-session[3464]: Connection closed by authenticating user maam 127.0.0.1 port 35084 [preauth]
+2026-12-25T13:43:09.145165+00:00 srv-stockage sshd-session[3499]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-25T13:43:10.897685+00:00 srv-stockage sshd-session[3499]: Failed password for maam from 127.0.0.1 port 55320 ssh2
+2026-12-25T13:43:12.775738+00:00 srv-stockage sshd-session[3499]: Connection closed by authenticating user maam 127.0.0.1 port 55320 [preauth]
+2026-12-25T13:45:25.395777+00:00 srv-stockage sshd-session[3689]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=maam
+2026-12-25T13:45:27.675533+00:00 srv-stockage sshd-session[3689]: Failed password for maam from 127.0.0.1 port 41244 ssh2
+2026-12-25T13:45:28.595995+00:00 srv-stockage sshd-session[3689]: Connection closed by authenticating user maam 127.0.0.1 port 41244 [preauth]
+2026-12-25T13:55:17.816089+00:00 srv-stockage sshd-session[3966]: Invalid user admin2 from 127.0.0.1 port 48238
+2026-12-25T13:55:17.820878+00:00 srv-stockage sshd-session[3966]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:55:17.820967+00:00 srv-stockage sshd-session[3966]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:55:17.831968+00:00 srv-stockage sshd-session[3964]: Invalid user admin1 from 127.0.0.1 port 48224
+2026-12-25T13:55:17.836987+00:00 srv-stockage sshd-session[3964]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:55:17.837006+00:00 srv-stockage sshd-session[3964]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:55:17.848028+00:00 srv-stockage sshd-session[3971]: Invalid user admin0 from 127.0.0.1 port 48260
+2026-12-25T13:55:17.851732+00:00 srv-stockage sshd-session[3971]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:55:17.851859+00:00 srv-stockage sshd-session[3971]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:55:17.853822+00:00 srv-stockage sshd-session[3967]: Invalid user admin3 from 127.0.0.1 port 48242
+2026-12-25T13:55:17.857978+00:00 srv-stockage sshd-session[3967]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:55:17.858119+00:00 srv-stockage sshd-session[3967]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:55:17.864600+00:00 srv-stockage sshd-session[3972]: Invalid user admin1 from 127.0.0.1 port 48270
+2026-12-25T13:55:17.868423+00:00 srv-stockage sshd-session[3968]: Invalid user admin4 from 127.0.0.1 port 48246
+2026-12-25T13:55:17.871922+00:00 srv-stockage sshd-session[3972]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:55:17.872042+00:00 srv-stockage sshd-session[3972]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:55:17.874131+00:00 srv-stockage sshd-session[3968]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:55:17.874241+00:00 srv-stockage sshd-session[3968]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:55:19.388594+00:00 srv-stockage sshd-session[3972]: Failed password for invalid user admin1 from 127.0.0.1 port 48270 ssh2
+2026-12-25T13:55:19.565137+00:00 srv-stockage sshd-session[3972]: Connection closed by invalid user admin1 127.0.0.1 port 48270 [preauth]
+2026-12-25T13:55:19.675882+00:00 srv-stockage sshd-session[3971]: Failed password for invalid user admin0 from 127.0.0.1 port 48260 ssh2
+2026-12-25T13:55:19.742527+00:00 srv-stockage sshd-session[3968]: Failed password for invalid user admin4 from 127.0.0.1 port 48246 ssh2
+2026-12-25T13:55:19.786429+00:00 srv-stockage sshd-session[3968]: Connection closed by invalid user admin4 127.0.0.1 port 48246 [preauth]
+2026-12-25T13:55:19.849658+00:00 srv-stockage sshd-session[3966]: Failed password for invalid user admin2 from 127.0.0.1 port 48238 ssh2
+2026-12-25T13:55:19.906633+00:00 srv-stockage sshd-session[3971]: Connection closed by invalid user admin0 127.0.0.1 port 48260 [preauth]
+2026-12-25T13:55:20.390101+00:00 srv-stockage sshd-session[3964]: Failed password for invalid user admin1 from 127.0.0.1 port 48224 ssh2
+2026-12-25T13:55:20.413858+00:00 srv-stockage sshd-session[3967]: Failed password for invalid user admin3 from 127.0.0.1 port 48242 ssh2
+2026-12-25T13:55:21.180248+00:00 srv-stockage sshd-session[3966]: Connection closed by invalid user admin2 127.0.0.1 port 48238 [preauth]
+2026-12-25T13:55:21.217749+00:00 srv-stockage sshd-session[3964]: Connection closed by invalid user admin1 127.0.0.1 port 48224 [preauth]
+2026-12-25T13:55:21.872742+00:00 srv-stockage sshd-session[3967]: Connection closed by invalid user admin3 127.0.0.1 port 48242 [preauth]
+2026-12-25T13:57:27.618111+00:00 srv-stockage sshd-session[4174]: Invalid user admin0 from 127.0.0.1 port 53364
+2026-12-25T13:57:27.622970+00:00 srv-stockage sshd-session[4175]: Invalid user admin1 from 127.0.0.1 port 53370
+2026-12-25T13:57:27.623873+00:00 srv-stockage sshd-session[4174]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:27.623893+00:00 srv-stockage sshd-session[4174]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:27.627624+00:00 srv-stockage sshd-session[4175]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:27.627656+00:00 srv-stockage sshd-session[4175]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:27.638927+00:00 srv-stockage sshd-session[4173]: Invalid user admin4 from 127.0.0.1 port 53348
+2026-12-25T13:57:27.641385+00:00 srv-stockage sshd-session[4177]: Invalid user admin1 from 127.0.0.1 port 53398
+2026-12-25T13:57:27.644802+00:00 srv-stockage sshd-session[4176]: Invalid user admin3 from 127.0.0.1 port 53382
+2026-12-25T13:57:27.647820+00:00 srv-stockage sshd-session[4177]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:27.648022+00:00 srv-stockage sshd-session[4177]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:27.651774+00:00 srv-stockage sshd-session[4173]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:27.653512+00:00 srv-stockage sshd-session[4176]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:27.653611+00:00 srv-stockage sshd-session[4176]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:27.653890+00:00 srv-stockage sshd-session[4173]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:27.655404+00:00 srv-stockage sshd-session[4178]: Invalid user admin2 from 127.0.0.1 port 53410
+2026-12-25T13:57:27.660824+00:00 srv-stockage sshd-session[4178]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:27.660844+00:00 srv-stockage sshd-session[4178]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:29.114109+00:00 srv-stockage sshd-session[4178]: Failed password for invalid user admin2 from 127.0.0.1 port 53410 ssh2
+2026-12-25T13:57:29.338131+00:00 srv-stockage sshd-session[4178]: Connection closed by invalid user admin2 127.0.0.1 port 53410 [preauth]
+2026-12-25T13:57:29.561761+00:00 srv-stockage sshd-session[4175]: Failed password for invalid user admin1 from 127.0.0.1 port 53370 ssh2
+2026-12-25T13:57:29.616144+00:00 srv-stockage sshd-session[4176]: Failed password for invalid user admin3 from 127.0.0.1 port 53382 ssh2
+2026-12-25T13:57:29.656275+00:00 srv-stockage sshd-session[4176]: Connection closed by invalid user admin3 127.0.0.1 port 53382 [preauth]
+2026-12-25T13:57:29.798539+00:00 srv-stockage sshd-session[4177]: Failed password for invalid user admin1 from 127.0.0.1 port 53398 ssh2
+2026-12-25T13:57:29.915755+00:00 srv-stockage sshd-session[4206]: Invalid user admin0 from 127.0.0.1 port 34138
+2026-12-25T13:57:29.919617+00:00 srv-stockage sshd-session[4206]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:29.919642+00:00 srv-stockage sshd-session[4206]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:29.973365+00:00 srv-stockage sshd-session[4211]: Invalid user admin1 from 127.0.0.1 port 34172
+2026-12-25T13:57:29.982528+00:00 srv-stockage sshd-session[4208]: Invalid user admin2 from 127.0.0.1 port 34160
+2026-12-25T13:57:29.989212+00:00 srv-stockage sshd-session[4205]: Invalid user admin1 from 127.0.0.1 port 34136
+2026-12-25T13:57:29.989767+00:00 srv-stockage sshd-session[4208]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:29.989790+00:00 srv-stockage sshd-session[4208]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:29.989940+00:00 srv-stockage sshd-session[4207]: Invalid user admin3 from 127.0.0.1 port 34144
+2026-12-25T13:57:29.991447+00:00 srv-stockage sshd-session[4210]: Invalid user admin4 from 127.0.0.1 port 34166
+2026-12-25T13:57:29.994152+00:00 srv-stockage sshd-session[4211]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:29.994169+00:00 srv-stockage sshd-session[4211]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:30.003195+00:00 srv-stockage sshd-session[4207]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:30.003249+00:00 srv-stockage sshd-session[4207]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:30.004334+00:00 srv-stockage sshd-session[4210]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:30.004459+00:00 srv-stockage sshd-session[4210]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:30.005134+00:00 srv-stockage sshd-session[4205]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:57:30.005420+00:00 srv-stockage sshd-session[4205]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:57:30.233538+00:00 srv-stockage sshd-session[4173]: Failed password for invalid user admin4 from 127.0.0.1 port 53348 ssh2
+2026-12-25T13:57:30.244940+00:00 srv-stockage sshd-session[4174]: Failed password for invalid user admin0 from 127.0.0.1 port 53364 ssh2
+2026-12-25T13:57:31.007411+00:00 srv-stockage sshd-session[4175]: Connection closed by invalid user admin1 127.0.0.1 port 53370 [preauth]
+2026-12-25T13:57:31.024782+00:00 srv-stockage sshd-session[4177]: Connection closed by invalid user admin1 127.0.0.1 port 53398 [preauth]
+2026-12-25T13:57:31.473949+00:00 srv-stockage sshd-session[4173]: Connection closed by invalid user admin4 127.0.0.1 port 53348 [preauth]
+2026-12-25T13:57:31.730771+00:00 srv-stockage sshd-session[4174]: Connection closed by invalid user admin0 127.0.0.1 port 53364 [preauth]
+2026-12-25T13:57:31.753519+00:00 srv-stockage sshd-session[4205]: Failed password for invalid user admin1 from 127.0.0.1 port 34136 ssh2
+2026-12-25T13:57:31.783730+00:00 srv-stockage sshd-session[4207]: Failed password for invalid user admin3 from 127.0.0.1 port 34144 ssh2
+2026-12-25T13:57:31.900675+00:00 srv-stockage sshd-session[4206]: Failed password for invalid user admin0 from 127.0.0.1 port 34138 ssh2
+2026-12-25T13:57:31.972766+00:00 srv-stockage sshd-session[4206]: Connection closed by invalid user admin0 127.0.0.1 port 34138 [preauth]
+2026-12-25T13:57:32.003574+00:00 srv-stockage sshd-session[4207]: Connection closed by invalid user admin3 127.0.0.1 port 34144 [preauth]
+2026-12-25T13:57:32.053324+00:00 srv-stockage sshd-session[4211]: Failed password for invalid user admin1 from 127.0.0.1 port 34172 ssh2
+2026-12-25T13:57:32.252881+00:00 srv-stockage sshd-session[4210]: Failed password for invalid user admin4 from 127.0.0.1 port 34166 ssh2
+2026-12-25T13:57:32.293872+00:00 srv-stockage sshd-session[4208]: Failed password for invalid user admin2 from 127.0.0.1 port 34160 ssh2
+2026-12-25T13:57:33.346530+00:00 srv-stockage sshd-session[4208]: Connection closed by invalid user admin2 127.0.0.1 port 34160 [preauth]
+2026-12-25T13:57:33.360162+00:00 srv-stockage sshd-session[4211]: Connection closed by invalid user admin1 127.0.0.1 port 34172 [preauth]
+2026-12-25T13:57:33.376475+00:00 srv-stockage sshd-session[4205]: Connection closed by invalid user admin1 127.0.0.1 port 34136 [preauth]
+2026-12-25T13:57:33.823186+00:00 srv-stockage sshd-session[4210]: Connection closed by invalid user admin4 127.0.0.1 port 34166 [preauth]
+2026-12-25T13:58:42.745634+00:00 srv-stockage sshd-session[4493]: Invalid user admin1 from 127.0.0.1 port 36616
+2026-12-25T13:58:42.747142+00:00 srv-stockage sshd-session[4491]: Invalid user admin4 from 127.0.0.1 port 36586
+2026-12-25T13:58:42.752394+00:00 srv-stockage sshd-session[4491]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:58:42.752429+00:00 srv-stockage sshd-session[4491]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:58:42.756845+00:00 srv-stockage sshd-session[4493]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:58:42.756942+00:00 srv-stockage sshd-session[4493]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:58:42.759043+00:00 srv-stockage sshd-session[4492]: Invalid user admin0 from 127.0.0.1 port 36602
+2026-12-25T13:58:42.763628+00:00 srv-stockage sshd-session[4492]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:58:42.763653+00:00 srv-stockage sshd-session[4492]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:58:42.787737+00:00 srv-stockage sshd-session[4495]: Invalid user admin2 from 127.0.0.1 port 36628
+2026-12-25T13:58:42.791209+00:00 srv-stockage sshd-session[4497]: Invalid user admin1 from 127.0.0.1 port 36642
+2026-12-25T13:58:42.795681+00:00 srv-stockage sshd-session[4495]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:58:42.796737+00:00 srv-stockage sshd-session[4495]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:58:42.799043+00:00 srv-stockage sshd-session[4497]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:58:42.799069+00:00 srv-stockage sshd-session[4497]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:58:42.801984+00:00 srv-stockage sshd-session[4496]: Invalid user admin3 from 127.0.0.1 port 36636
+2026-12-25T13:58:42.808019+00:00 srv-stockage sshd-session[4496]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-25T13:58:42.808423+00:00 srv-stockage sshd-session[4496]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+2026-12-25T13:58:44.416308+00:00 srv-stockage sshd-session[4496]: Failed password for invalid user admin3 from 127.0.0.1 port 36636 ssh2
+2026-12-25T13:58:44.467318+00:00 srv-stockage sshd-session[4492]: Failed password for invalid user admin0 from 127.0.0.1 port 36602 ssh2
+2026-12-25T13:58:44.522574+00:00 srv-stockage sshd-session[4497]: Failed password for invalid user admin1 from 127.0.0.1 port 36642 ssh2
+2026-12-25T13:58:44.530182+00:00 srv-stockage sshd-session[4495]: Failed password for invalid user admin2 from 127.0.0.1 port 36628 ssh2
+2026-12-25T13:58:44.814101+00:00 srv-stockage sshd-session[4496]: Connection closed by invalid user admin3 127.0.0.1 port 36636 [preauth]
+2026-12-25T13:58:44.818111+00:00 srv-stockage sshd-session[4492]: Connection closed by invalid user admin0 127.0.0.1 port 36602 [preauth]
+2026-12-25T13:58:44.910794+00:00 srv-stockage sshd-session[4491]: Failed password for invalid user admin4 from 127.0.0.1 port 36586 ssh2
+2026-12-25T13:58:45.566512+00:00 srv-stockage sshd-session[4493]: Failed password for invalid user admin1 from 127.0.0.1 port 36616 ssh2
+2026-12-25T13:58:46.138546+00:00 srv-stockage sshd-session[4493]: Connection closed by invalid user admin1 127.0.0.1 port 36616 [preauth]
+2026-12-25T13:58:46.152621+00:00 srv-stockage sshd-session[4495]: Connection closed by invalid user admin2 127.0.0.1 port 36628 [preauth]
+2026-12-25T13:58:46.184976+00:00 srv-stockage sshd-session[4497]: Connection closed by invalid user admin1 127.0.0.1 port 36642 [preauth]
+2026-12-25T13:58:46.582149+00:00 srv-stockage sshd-session[4491]: Connection closed by invalid user admin4 127.0.0.1 port 36586 [preauth]

@@ -1,0 +1,18 @@
+== /tank/test-clair essai 1
+  WRITE: bw=227MiB/s (238MB/s), 227MiB/s-227MiB/s (238MB/s-238MB/s), io=512MiB (537MB), run=2252-2252msec
+   READ: bw=375MiB/s (393MB/s), 375MiB/s-375MiB/s (393MB/s-393MB/s), io=512MiB (537MB), run=1367-1367msec
+== /tank/test-clair essai 2
+  WRITE: bw=107MiB/s (112MB/s), 107MiB/s-107MiB/s (112MB/s-112MB/s), io=512MiB (537MB), run=4786-4786msec
+   READ: bw=162MiB/s (170MB/s), 162MiB/s-162MiB/s (170MB/s-170MB/s), io=512MiB (537MB), run=3158-3158msec
+== /tank/test-clair essai 3
+  WRITE: bw=138MiB/s (144MB/s), 138MiB/s-138MiB/s (144MB/s-144MB/s), io=512MiB (537MB), run=3721-3721msec
+   READ: bw=333MiB/s (350MB/s), 333MiB/s-333MiB/s (350MB/s-350MB/s), io=512MiB (537MB), run=1536-1536msec
+== /tank/hospital/test-chiffre essai 1
+  WRITE: bw=107MiB/s (112MB/s), 107MiB/s-107MiB/s (112MB/s-112MB/s), io=512MiB (537MB), run=4804-4804msec
+   READ: bw=317MiB/s (332MB/s), 317MiB/s-317MiB/s (332MB/s-332MB/s), io=512MiB (537MB), run=1615-1615msec
+== /tank/hospital/test-chiffre essai 2
+  WRITE: bw=182MiB/s (191MB/s), 182MiB/s-182MiB/s (191MB/s-191MB/s), io=512MiB (537MB), run=2810-2810msec
+   READ: bw=303MiB/s (317MB/s), 303MiB/s-303MiB/s (317MB/s-317MB/s), io=512MiB (537MB), run=1691-1691msec
+== /tank/hospital/test-chiffre essai 3
+  WRITE: bw=127MiB/s (133MB/s), 127MiB/s-127MiB/s (133MB/s-133MB/s), io=512MiB (537MB), run=4030-4030msec
+   READ: bw=246MiB/s (258MB/s), 246MiB/s-246MiB/s (258MB/s-258MB/s), io=512MiB (537MB), run=2079-2079msec

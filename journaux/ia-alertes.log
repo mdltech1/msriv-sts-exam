@@ -1,0 +1,7 @@
+2026-12-25T13:37:02+00:00 ALERTE IA 2026-12-25T13:36:00+00:00 score=-0.771 (seuil -0.568) : ssh_echecs=6 (max normal 1)
+2026-12-25T13:39:03+00:00 ALERTE IA 2026-12-25T13:38:00+00:00 score=-0.887 (seuil -0.568) : smb_ecritures=153 (max normal 6), smb_renommages=150 (max normal 3), smb_fichiers=153 (max normal 8)
+2026-12-25T13:43:02+00:00 ALERTE IA 2026-12-25T13:42:00+00:00 score=-0.673 (seuil -0.568) : ssh_echecs=2 (max normal 1)
+2026-12-25T13:56:03+00:00 ALERTE IA 2026-12-25T13:55:00+00:00 score=-0.76 (seuil -0.568) : ssh_echecs=6 (max normal 1)
+2026-12-25T13:58:02+00:00 ALERTE IA 2026-12-25T13:57:00+00:00 score=-0.741 (seuil -0.568) : ssh_echecs=12 (max normal 1)
+2026-12-25T13:59:02+00:00 ALERTE IA 2026-12-25T13:58:00+00:00 score=-0.641 (seuil -0.568) : ssh_echecs=6 (max normal 1)
+2026-12-25T14:00:02+00:00 ALERTE IA 2026-12-25T13:59:00+00:00 score=-0.843 (seuil -0.568) : smb_ecritures=150 (max normal 6), smb_renommages=150 (max normal 3), smb_fichiers=150 (max normal 8)

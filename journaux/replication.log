@@ -1,0 +1,190 @@
+2026-12-23T11:59:16+00:00 ECHEC auto-20261223-1156 -> auto-20261223-115915
+2026-12-23T12:00:03+00:00 ECHEC auto-20261223-115915 -> auto-20261223-120002
+2026-12-23T12:01:55+00:00 OK auto-20261223-120002 -> auto-20261223-120154 en 1.135906940s (codes: 0 1)
+2026-12-23T12:05:06+00:00 OK auto-20261223-120154 -> auto-20261223-120502 en 2.526224375s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T12:15:05+00:00 OK auto-20261223-120502 -> auto-20261223-121502 en 2.077325107s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T12:30:15+00:00 OK auto-20261223-121502 -> auto-20261223-123012 en 2.050215399s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T12:45:05+00:00 OK auto-20261223-123012 -> auto-20261223-124502 en 2.317973093s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T13:00:05+00:00 OK auto-20261223-124502 -> auto-20261223-130002 en 2.008648108s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T13:15:05+00:00 OK auto-20261223-130002 -> auto-20261223-131502 en 1.803225533s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T13:30:05+00:00 OK auto-20261223-131502 -> auto-20261223-133002 en 2.325207104s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T13:45:09+00:00 OK auto-20261223-133002 -> auto-20261223-134503 en 4.564405378s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T14:00:14+00:00 OK auto-20261223-134503 -> auto-20261223-140004 en 6.372075614s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T14:15:12+00:00 OK auto-20261223-140004 -> auto-20261223-141504 en 5.999849614s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T14:30:13+00:00 OK auto-20261223-141504 -> auto-20261223-143004 en 6.872176062s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T14:45:12+00:00 OK auto-20261223-143004 -> auto-20261223-144505 en 4.416873164s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T15:00:13+00:00 OK auto-20261223-144505 -> auto-20261223-150004 en 7.400558827s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T15:15:13+00:00 OK auto-20261223-150004 -> auto-20261223-151505 en 6.522487943s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T15:30:13+00:00 OK auto-20261223-151505 -> auto-20261223-153005 en 6.146893951s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T15:45:12+00:00 OK auto-20261223-153005 -> auto-20261223-154504 en 6.412003281s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T16:00:14+00:00 OK auto-20261223-154504 -> auto-20261223-160004 en 7.770659848s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T16:15:13+00:00 OK auto-20261223-160004 -> auto-20261223-161504 en 6.349054087s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T16:30:08+00:00 OK auto-20261223-161504 -> auto-20261223-163002 en 4.321584569s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T16:45:05+00:00 OK auto-20261223-163002 -> auto-20261223-164502 en 2.972252879s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T17:00:07+00:00 OK auto-20261223-164502 -> auto-20261223-170003 en 3.096640547s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T17:15:11+00:00 OK auto-20261223-170003 -> auto-20261223-171503 en 5.637970709s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T17:30:16+00:00 OK auto-20261223-171503 -> auto-20261223-173006 en 7.513502802s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T17:45:14+00:00 OK auto-20261223-173006 -> auto-20261223-174504 en 7.466802054s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T18:00:14+00:00 OK auto-20261223-174504 -> auto-20261223-180004 en 7.476666280s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T18:15:13+00:00 OK auto-20261223-180004 -> auto-20261223-181504 en 6.651241690s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T18:30:08+00:00 OK auto-20261223-181504 -> auto-20261223-183003 en 4.015843467s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T18:45:07+00:00 OK auto-20261223-183003 -> auto-20261223-184503 en 3.450330766s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T19:00:06+00:00 OK auto-20261223-184503 -> auto-20261223-190002 en 3.198422354s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T19:45:08+00:00 OK auto-20261223-190002 -> auto-20261223-194503 en 4.958576910s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T20:00:16+00:00 OK auto-20261223-194503 -> auto-20261223-200005 en 7.851353164s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T20:30:06+00:00 OK auto-20261223-200005 -> auto-20261223-203002 en 2.948858034s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T20:45:08+00:00 OK auto-20261223-203002 -> auto-20261223-204503 en 3.421392658s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T21:00:08+00:00 OK auto-20261223-204503 -> auto-20261223-210003 en 4.257968546s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T21:15:08+00:00 OK auto-20261223-210003 -> auto-20261223-211502 en 4.528879535s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T21:30:06+00:00 OK auto-20261223-211502 -> auto-20261223-213002 en 3.120271714s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T21:45:07+00:00 OK auto-20261223-213002 -> auto-20261223-214502 en 3.678978138s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T22:00:07+00:00 OK auto-20261223-214502 -> auto-20261223-220002 en 3.729925656s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T22:15:16+00:00 OK auto-20261223-220002 -> auto-20261223-221507 en 6.882456963s (codes: 0 1)
+cannot receive primarycache property on backup/hospital/test-chiffre: permission denied
+2026-12-23T22:30:07+00:00 OK auto-20261223-221507 -> auto-20261223-223003 en 3.401840925s (codes: 0 1)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-23T23:00:11+00:00 ECHEC  -> auto-20261223-230005 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-23T23:15:13+00:00 ECHEC  -> auto-20261223-231506 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-23T23:30:12+00:00 ECHEC  -> auto-20261223-233005 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-23T23:45:11+00:00 ECHEC  -> auto-20261223-234504 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T00:00:11+00:00 ECHEC  -> auto-20261224-000004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T00:15:12+00:00 ECHEC  -> auto-20261224-001505 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T00:30:12+00:00 ECHEC  -> auto-20261224-003005 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T00:45:11+00:00 ECHEC  -> auto-20261224-004505 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T01:00:13+00:00 ECHEC  -> auto-20261224-010006 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T01:08:45+00:00 ECHEC  -> auto-20261224-010838 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T01:15:11+00:00 ECHEC  -> auto-20261224-011504 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T01:30:13+00:00 ECHEC  -> auto-20261224-013006 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T01:45:11+00:00 ECHEC  -> auto-20261224-014504 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T02:00:11+00:00 ECHEC  -> auto-20261224-020004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T02:15:11+00:00 ECHEC  -> auto-20261224-021505 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T02:30:11+00:00 ECHEC  -> auto-20261224-023005 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T02:45:11+00:00 ECHEC  -> auto-20261224-024504 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T03:00:11+00:00 ECHEC  -> auto-20261224-030004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T03:15:11+00:00 ECHEC  -> auto-20261224-031505 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T03:30:10+00:00 ECHEC  -> auto-20261224-033004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T03:45:10+00:00 ECHEC  -> auto-20261224-034504 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T04:00:11+00:00 ECHEC  -> auto-20261224-040004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T04:15:11+00:00 ECHEC  -> auto-20261224-041505 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T04:30:11+00:00 ECHEC  -> auto-20261224-043004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T04:45:10+00:00 ECHEC  -> auto-20261224-044504 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T05:00:10+00:00 ECHEC  -> auto-20261224-050004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T05:15:14+00:00 ECHEC  -> auto-20261224-051507 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T05:30:12+00:00 ECHEC  -> auto-20261224-053006 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T05:45:13+00:00 ECHEC  -> auto-20261224-054506 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T06:00:11+00:00 ECHEC  -> auto-20261224-060004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T06:15:11+00:00 ECHEC  -> auto-20261224-061505 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-24T06:30:12+00:00 ECHEC  -> auto-20261224-063005 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-25T13:30:11+00:00 ECHEC  -> auto-20261225-133005 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-25T13:45:11+00:00 ECHEC  -> auto-20261225-134504 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-25T14:00:10+00:00 ECHEC  -> auto-20261225-140004 (codes: 1 255)
+cannot send 'tank/hospital': zero-length incremental source
+ssh: connect to host 192.168.56.20 port 22: No route to host
+2026-12-25T14:15:10+00:00 ECHEC  -> auto-20261225-141504 (codes: 1 255)
