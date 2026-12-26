@@ -90,6 +90,8 @@ sudo python3 /opt/ia/detection.py evaluer DEBUT_TEST FIN_TEST
 | Restauration depuis srv-backup      | 1,45 s, 200/200 empreintes SHA-256 valides                                        |
 | Coût du chiffrement (fio, 3 essais) | −11,9 % en écriture, −0,5 % en lecture, dans la variabilité des mesures           |
 | Détection IA, test final            | 2 attaques sur 2 détectées en 41 et 42 s, 1 fausse alerte sur 11 minutes normales |
+| Campagne automatique (20 attaques, 3 h) | 18 attaques sur 20 détectées, précision 0,95, 1 fausse alerte en 143 minutes ; les 2 manquées sont des forces brutes lentes |
+| Supervision Grafana                 | Score de l'IA, pool, clé, réplications et système en direct ; force brute visible en moins d'une minute |
 
 Le rapport détaille le protocole, les limites du modèle et l'alignement sur les référentiels de la DCSSI.
 
@@ -110,3 +112,8 @@ Dossier `supervision/` : `sudo bash supervision/installer_supervision.sh` sur sr
 ## Campagne d'évaluation (20 attaques)
 
 `ia/campagne.sh` (apprentissage puis test), `ia/campagne_test.sh` (test seul, apprentissage réutilisé), `ia/comparer.py` (5 méthodes), `ia/figures.py` (graphiques). Résultats : `resultats/`.
+
+## Captures et schémas
+
+- `captures/` : les 20 captures d'écran des essais (réseau, pool, chiffrement, accès, audit, réplication, panne, restaurations, IA, fio, Grafana), numérotées dans l'ordre du rapport.
+- `schemas/` : architecture logique, schéma réseau et schéma de sécurité.

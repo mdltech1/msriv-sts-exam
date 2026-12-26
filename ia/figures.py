@@ -23,7 +23,7 @@ S = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac"]   # palette catégor
 # ---- Figure : chronologie des 180 minutes de test
 TYPES = [("rancongiciel", "Rançongiciel (150 fichiers)", S[1]), ("rancongiciel_partiel", "Rançongiciel partiel (20)", S[4]),
          ("force_brute", "Force brute SSH", S[2]), ("force_brute_lente", "Force brute lente", S[3])]
-fig, ax = plt.subplots(figsize=(11, 4.1), dpi=200)
+fig, ax = plt.subplots(figsize=(11, 3.4), dpi=200)
 t = np.arange(len(x)); s = x["score_isolation_forest_seul"].values
 for k, lab, c in TYPES:
     for j, i in enumerate(np.where((x.attaque == k).values)[0]):
@@ -37,14 +37,14 @@ ax.set_xticks(ticks); ax.set_xticklabels([x.index[i].strftime("%H:%M") for i in 
 ax.set_xlim(-1, len(x)); ax.set_ylim(0.3, 0.88)
 ax.set_ylabel("score d'anomalie"); ax.set_xlabel("heure du serveur (25-26 décembre 2026)")
 ax.grid(axis="y", color="#e3e8eb", lw=0.8); ax.set_axisbelow(True)
-ax.legend(ncol=4, fontsize=8.6, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.22))
+ax.legend(ncol=4, fontsize=8.6, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.27))
 fig.tight_layout(); fig.savefig("fig_chronologie.png", facecolor="white"); plt.close()
 
 # ---- Figure : courbes précision-rappel
 METH = [("isolation_forest_seul", "Isolation Forest (avec ou sans garde-fou)", S[0]),
         ("règle__dépassement_du_maximum", "Règle : dépassement du maximum", S[1]),
         ("local_outlier_factor", "Local Outlier Factor", S[2]), ("one-class_svm", "One-Class SVM", S[3])]
-fig, ax = plt.subplots(figsize=(11, 3.9), dpi=200)
+fig, ax = plt.subplots(figsize=(11, 3.2), dpi=200)
 for k, lab, c in METH:
     sc = x["score_" + k]; p, r, _ = precision_recall_curve(reel, sc); ap = average_precision_score(reel, sc)
     ax.step(r, p, where="post", color=c, lw=2, label=f"{lab} (AP {ap:.2f})".replace(".", ","))
